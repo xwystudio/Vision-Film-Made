@@ -1,4 +1,4 @@
 interface:
   display_name: "影视调色板-万视如约电影工作室"
-  short_description: "提取五个主色，或按参考画面校正镜头间的影调与色调"
-  default_prompt: "用 $film-palette-wanshiruyue 分析影调和色调。有参考和待调画面时，请给出镜头匹配步骤。"
+  short_description: "提取五个主色，按参考匹配实拍或 AI 生成镜头的色彩"
+  default_prompt: "用 $film-palette-wanshiruyue 分析参考画面，并给出适合实拍或 AI 视频的镜头匹配方案。"
