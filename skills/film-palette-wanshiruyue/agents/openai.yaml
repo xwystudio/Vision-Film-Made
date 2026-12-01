@@ -1,0 +1,4 @@
+interface:
+  display_name: "影视调色板-万视如约电影工作室"
+  short_description: "从一张图片提取五个能代表影调和色调的主色"
+  default_prompt: "用 $film-palette-wanshiruyue 分析这张图片并提取调色板。"
