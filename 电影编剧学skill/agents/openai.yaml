@@ -1,0 +1,4 @@
+interface:
+  display_name: "电影编剧学（汪流）"
+  short_description: "基于汪流电影编剧理论进行构思、剧本创作、改编与剧本诊断"
+  default_prompt: "使用 $film-screenwriting-wangliu，按人物、情节、视觉造型和视听叙事方法创作或修改我的电影剧本。"

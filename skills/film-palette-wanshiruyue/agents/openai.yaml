@@ -1,4 +1,0 @@
-interface:
-  display_name: "影视调色板-万视如约电影工作室"
-  short_description: "单图取色、实拍校色与 AI 视频全局色调提示词"
-  default_prompt: "用 $film-palette-wanshiruyue 分析单图，或先确认视频来源，再给出实拍校正步骤或一段 AI 视频全局影调和色调提示词。"
